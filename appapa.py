@@ -10,8 +10,8 @@ def on_click():
     counter_label.config(text=f"Закусонов съедено: {zakysoncheke}")
 
 app = tk.Tk()
-app.title = ("Zakysone")
-app.geometry = ("1280x720")
+app.title("Zakysone")
+app.geometry("1280x720")
 
 img = Image.open("images.png")
 pic = ImageTk.PhotoImage(img)
